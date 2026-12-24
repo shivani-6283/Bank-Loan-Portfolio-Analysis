@@ -47,6 +47,18 @@ The bank requires a consolidated view of its loan portfolio to track loan distri
 - Interactive Dashboard Development
 - Page Navigator
 - SQL Query Writing & Business Analysis
+  
+---
+
+## 📊 **DASHBOARD PREVIEW**
+
+### **1. Summary Dashboard**
+
+![Summary Dashboard](docs/Dashboard%201.png)
+
+### **2. Overview Dashboard**
+
+![Overview Dashboard](docs/Dashboard%202.png)
 
 ---
 
